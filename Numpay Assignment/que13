@@ -1,0 +1,4 @@
+import numpy as np
+
+a = np.array([10, 60, 30, 80, 45, 90])
+print(np.where(a > 50))
