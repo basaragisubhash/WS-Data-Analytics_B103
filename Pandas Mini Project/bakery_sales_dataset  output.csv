@@ -1,0 +1,41 @@
+Order_ID,Product_Name,Category,Size,Unit_Price_INR,Quantity_Sold,Stock_Remaining,Order_Channel,Order_Date
+1,Chocolate Truffle,Cake,Small,450.0,2.0,8.0,Walk-in,2026-12-01
+2,Black Forest,Cake,Medium,650.0,1.0,6.0,Online,2026-12-01
+3,Vanilla,Cake,Small,350.0,3.0,10.0,Walk-in,2026-12-02
+4,Red Velvet,Cake,Large,1200.0,1.0,4.0,Online,2026-12-02
+5,Butterscotch,Cake,Medium,700.0,2.0,7.0,Phone,2026-12-03
+6,Pineapple,Cake,Small,400.0,2.0,9.0,Walk-in,2026-12-03
+7,Cheesecake,Cake,Medium,900.0,1.0,3.0,Online,2026-12-04
+8,Strawberry,Cake,Large,1100.0,1.0,5.0,Walk-in,2026-12-04
+9,Chocolate Cupcake,Cupcake,Single,80.0,12.0,30.0,Walk-in,2026-12-05
+10,Blueberry Muffin,Muffin,Single,90.0,8.0,24.0,Online,2026-12-05
+11,Brownie,Dessert,Single,120.0,10.0,20.0,Walk-in,2026-12-06
+12,Donut,Pastry,Single,70.0,15.0,35.0,Phone,2026-12-06
+13,Chocolate Truffle,Cake,Medium,750.0,1.0,5.0,Online,2026-12-07
+14,Black Forest,Cake,Large,950.0,1.0,3.0,Walk-in,2026-12-07
+15,Vanilla,Cake,Medium,600.0,2.0,8.0,Phone,2026-12-08
+16,Red Velvet,Cake,Small,700.0,2.0,6.0,Online,2026-12-08
+17,Butterscotch,Cake,Large,1050.0,1.0,4.0,Walk-in,2026-12-09
+18,Pineapple,Cake,Medium,650.0,2.0,7.0,Online,2026-12-09
+19,Cheesecake,Cake,Large,1400.0,1.0,2.0,Phone,2026-12-10
+20,Strawberry,Cake,Medium,800.0,1.0,6.0,Walk-in,2026-12-10
+21,Chocolate Cupcake,Cupcake,Single,85.0,10.0,25.0,Online,2026-12-11
+22,Blueberry Muffin,Muffin,Single,95.0,6.0,18.0,Walk-in,2026-12-11
+23,Brownie,Dessert,Single,130.0,8.0,16.0,Phone,2026-12-12
+24,Donut,Pastry,Single,75.0,12.0,28.0,Online,2026-12-12
+25,Chocolate Truffle,Cake,Large,1300.0,1.0,3.0,Online,2026-12-13
+26,Black Forest,Cake,Medium,700.0,2.0,5.0,Walk-in,2026-12-13
+27,Vanilla,Cake,Large,900.0,1.0,4.0,Phone,2026-12-14
+28,Red Velvet,Cake,Medium,,1.0,5.0,Online,2026-12-14
+29,Butterscotch,Cake,Small,500.0,,7.0,Walk-in,2026-12-15
+30,Pineapple,Cake,Large,1000.0,1.0,,Phone,2026-12-15
+31,Cheesecake,Cake,Small,550.0,2.0,4.0,,2026-12-16
+32,Strawberry,Cake,Large,1150.0,1.0,3.0,Online,2026-12-16
+33,Chocolate Cupcake,Cupcake,Single,80.0,15.0,,Walk-in,2026-12-17
+34,Blueberry Muffin,Muffin,Single,,7.0,20.0,Online,2026-12-17
+35,Brownie,Dessert,Single,125.0,,14.0,Phone,2026-12-18
+36,Donut,Pastry,Single,72.0,14.0,30.0,Walk-in,2026-12-18
+37,Chocolate Truffle,Cake,Medium,780.0,2.0,4.0,Online,2026-12-19
+38,Black Forest,Cake,Small,480.0,2.0,8.0,Phone,2026-12-19
+39,Vanilla,Cake,Small,360.0,3.0,9.0,Walk-in,2026-12-20
+40,Red Velvet,Cake,Large,1250.0,1.0,2.0,Online,2026-12-20
