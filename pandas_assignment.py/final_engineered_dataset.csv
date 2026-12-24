@@ -1,0 +1,31 @@
+person_name,political_leader,country_long,continent,military_rank,city,currency,leader_first_name,power_start_year,years_in_power,leader_experience,is_top_10_military,city_country,leader_tenure_group
+Aarav Mehta,Narendra Modi 2014,India,Asia,4.0,Mumbai,USD,Narendra,2014.0,12.0,Experienced,1,"Mumbai, India",Long
+Diya Shah,Narendra Modi 2014,India,Asia,4.0,Ahmedabad,usd,Narendra,2014.0,12.0,Experienced,1,"Ahmedabad, India",Long
+Kabir Patel,Narendra Modi 2014,India,Asia,4.0,New Delhi,INR,Narendra,2014.0,12.0,Experienced,1,"New Delhi, India",Long
+Mira Desai,Narendra Modi 2014,India,Asia,4.0,Bengaluru,USD,Narendra,2014.0,12.0,Experienced,1,"Bengaluru, India",Long
+Ishaan Rao,Narendra Modi 2014,India,Asia,4.0,Hyderabad,INR,Narendra,2014.0,12.0,Experienced,1,"Hyderabad, India",Long
+Olivia Smith,Donald Trump 2025,United States,North America,1.0,New York,USD,Donald,2025.0,1.0,Beginner,1,"New York, United States",Short
+Noah Johnson,Donald Trump 2025,United States,North America,1.0,Los Angeles,usd,Donald,2025.0,1.0,Beginner,1,"Los Angeles, United States",Short
+Emma Brown,Donald Trump 2025,United States,North America,1.0,Miami,USD,Donald,2025.0,1.0,Beginner,1,"Miami, United States",Short
+Liam Wilson,Donald Trump 2025,United States,North America,1.0,Chicago,USD,Donald,2025.0,1.0,Beginner,1,"Chicago, United States",Short
+Lucas Martin,Emmanuel Macron 2017,France,Europe,7.0,Paris,EUR,Emmanuel,2017.0,9.0,Intermediate,1,"Paris, France",Medium
+Chloe Bernard,Emmanuel Macron 2017,France,Europe,7.0,Lyon,USD,Emmanuel,2017.0,9.0,Intermediate,1,"Lyon, France",Medium
+Oliver Müller,Friedrich Merz 2025,Germany,Europe,5.0,Berlin,EUR,Friedrich,2025.0,1.0,Beginner,1,"Berlin, Germany",Short
+Amelia Fischer,Friedrich Merz 2025,Germany,Europe,5.0,Munich,USD,Friedrich,2025.0,1.0,Beginner,1,"Munich, Germany",Short
+Jack Taylor,Keir Starmer 2024,United Kingdom,Europe,6.0,London,GBP,Keir,2024.0,2.0,Beginner,1,"London, United Kingdom",Short
+Sofia Rossi,Giorgia Meloni 2022,Italy,Europe,10.0,Milan,EUR,Giorgia,2022.0,4.0,Beginner,1,"Milan, Italy",Short
+Ethan Chen,Xi Jinping 2013,China,Asia,3.0,Beijing,CNY,Xi,2013.0,13.0,Experienced,1,"Beijing, China",Long
+Ava Wang,Xi Jinping 2013,China,Asia,3.0,Shanghai,USD,Xi,2013.0,13.0,Experienced,1,"Shanghai, China",Long
+Mason Tanaka,Sanae Takaichi 2025,Japan,Asia,8.0,Tokyo,JPY,Sanae,2025.0,1.0,Beginner,1,"Tokyo, Japan",Short
+Isabella Santos,Luiz Inácio Lula da Silva 2023,Brazil,South America,12.0,São Paulo,BRL,Luiz,2023.0,3.0,Beginner,0,"São Paulo, Brazil",Short
+James Silva,Luiz Inácio Lula da Silva 2023,Brazil,South America,12.0,Rio de Janeiro,USD,Luiz,2023.0,3.0,Beginner,0,"Rio de Janeiro, Brazil",Short
+Amir Khan,Shehbaz Sharif 2024,Pakistan,Asia,9.0,Karachi,PKR,Shehbaz,2024.0,2.0,Beginner,1,"Karachi, Pakistan",Short
+Zara Ahmed,,United Arab Emirates,Asia,11.0,Dubai,AED,,,,Unknown,0,"Dubai, United Arab Emirates",Unknown
+Leo Garcia,Claudia Sheinbaum 2024,Mexico,North America,18.0,Mexico City,MXN,Claudia,2024.0,2.0,Beginner,0,"Mexico City, Mexico",Short
+Mia Wilson,Anthony Albanese 2022,Australia,Oceania,16.0,Sydney,AUD,Anthony,2022.0,4.0,Beginner,0,"Sydney, Australia",Short
+Evelyn Clark,Unknown,Canada,North America,,Toronto,CAD,Unknown,,,Unknown,0,"Toronto, Canada",Unknown
+Benjamin Lee,Lee Hsien Loong 2004,Singapore,Asia,14.0,,USD,Lee,2004.0,22.0,Experienced,0,Singapore,Long
+Harper Kim,Yoon Suk Yeol 2022,South Korea,Asia,6.0,Seoul,KRW,Yoon,2022.0,4.0,Beginner,1,"Seoul, South Korea",Short
+Elijah Brown,Cyril Ramaphosa 2018,South Africa,Africa,29.0,Johannesburg,ZAR,Cyril,2018.0,8.0,Intermediate,0,"Johannesburg, South Africa",Medium
+Grace Ndlovu,Cyril Ramaphosa 2018,South Africa,Africa,,Cape Town,USD,Cyril,2018.0,8.0,Intermediate,0,"Cape Town, South Africa",Medium
+Daniel Costa,Pedro Sánchez 2018,Spain,Europe,17.0,Madrid,EUR,Pedro,2018.0,8.0,Intermediate,0,"Madrid, Spain",Medium

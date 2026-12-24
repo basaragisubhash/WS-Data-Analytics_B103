@@ -1,0 +1,31 @@
+person_name,political_leader,country_long,continent,military_rank,city,currency
+Aarav Mehta,Narendra Modi 2014,India,Asia,4.0,Mumbai,USD
+Diya Shah,Narendra Modi 2014,India,Asia,4.0,Ahmedabad,usd
+Kabir Patel,Narendra Modi 2014,India,Asia,4.0,New Delhi,INR
+Mira Desai,Narendra Modi 2014,India,Asia,4.0,Bengaluru,USD
+Ishaan Rao,Narendra Modi 2014,India,Asia,4.0,Hyderabad,INR
+Olivia Smith,Donald Trump 2025,United States,North America,1.0,New York,USD
+Noah Johnson,Donald Trump 2025,United States,North America,1.0,Los Angeles,usd
+Emma Brown,Donald Trump 2025,United States,North America,1.0,Miami,USD
+Liam Wilson,Donald Trump 2025,United States,North America,1.0,Chicago,USD
+Lucas Martin,Emmanuel Macron 2017,France,Europe,7.0,Paris,EUR
+Chloe Bernard,Emmanuel Macron 2017,France,Europe,7.0,Lyon,USD
+Oliver Müller,Friedrich Merz 2025,Germany,Europe,5.0,Berlin,EUR
+Amelia Fischer,Friedrich Merz 2025,Germany,Europe,5.0,Munich,USD
+Jack Taylor,Keir Starmer 2024,United Kingdom,Europe,6.0,London,GBP
+Sofia Rossi,Giorgia Meloni 2022,Italy,Europe,10.0,Milan,EUR
+Ethan Chen,Xi Jinping 2013,China,Asia,3.0,Beijing,CNY
+Ava Wang,Xi Jinping 2013,China,Asia,3.0,Shanghai,USD
+Mason Tanaka,Sanae Takaichi 2025,Japan,Asia,8.0,Tokyo,JPY
+Isabella Santos,Luiz Inácio Lula da Silva 2023,Brazil,South America,12.0,São Paulo,BRL
+James Silva,Luiz Inácio Lula da Silva 2023,Brazil,South America,12.0,Rio de Janeiro,USD
+Amir Khan,Shehbaz Sharif 2024,Pakistan,Asia,9.0,Karachi,PKR
+Zara Ahmed,,United Arab Emirates,Asia,11.0,Dubai,AED
+Leo Garcia,Claudia Sheinbaum 2024,Mexico,North America,18.0,Mexico City,MXN
+Mia Wilson,Anthony Albanese 2022,Australia,Oceania,16.0,Sydney,AUD
+Evelyn Clark,Unknown,Canada,North America,,Toronto,CAD
+Benjamin Lee,Lee Hsien Loong 2004,Singapore,Asia,14.0,,USD
+Harper Kim,Yoon Suk Yeol 2022,South Korea,Asia,6.0,Seoul,KRW
+Elijah Brown,Cyril Ramaphosa 2018,South Africa,Africa,29.0,Johannesburg,ZAR
+Grace Ndlovu,Cyril Ramaphosa 2018,South Africa,Africa,,Cape Town,USD
+Daniel Costa,Pedro Sánchez 2018,Spain,Europe,17.0,Madrid,EUR
